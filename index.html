@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Cart</title>
+    <meta name="description"
+        content="Experience pure sound with SonicPro X1. Premium wireless noise-cancelling headphones.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+        <!-- Background Elements -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+
+        <div class="product-card">
+            <div class="product-image-section">
+                <div class="image-wrapper">
+                    <img src="images.jpg" alt="SonicPro X1 Headphones" class="product-img" id="productImage">
+                </div>
+                <!-- Thumbnails (Optional for future, but good to have structure) -->
+                <div class="thumbnails">
+                    <button class="thumb active" aria-label="Black Color Variant"></button>
+                    <button class="thumb" aria-label="Silver Color Variant" style="background: #e0e0e0;"></button>
+                    <button class="thumb" aria-label="Gold Color Variant" style="background: #d4af37;"></button>
+                </div>
+            </div>
+
+            <div class="product-details-section">
+                <div class="header">
+                    <span class="tag">Limited Edition</span>
+                    <div class="rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <span>(5.0)</span>
+                    </div>
+                </div>
+
+                <h1 class="product-title">BLANKO DUSK</h1>
+                <p class="product-subtitle">The Best Fragrance</p>
+
+                <div class="price-container">
+                    <span class="currency">₹</span>
+                    <span class="amount" id="productPrice">639</span>
+                    <span class="period">.00</span>
+                </div>
+
+                <p class="description">
+                    BLANKO Dusk is a bold, modern fragrance crafted for moments that linger after sunset, designed for
+                    those who leave an impression without trying, BLANKO
+                    Dusk is not just a perfume—its a statement of confidence, mystery, and timeless style.
+                </p>
+
+                <div class="notes">
+                    <div>
+                        <span>Top</span>
+                        <p>Bergamot, Black Pepper</p>
+                    </div>
+                    <div>
+                        <span>Heart</span>
+                        <p>Amber, Lavender</p>
+                    </div>
+                    <div>
+                        <span>Base</span>
+                        <p>Vanilla, Sandalwood, Musk</p>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <div class="feature-item">
+                        <i class="ri-moon-line"></i>
+                        <span>Evening Fragrance</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="ri-fire-line"></i>
+                        <span>Warm Woody Notes</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="ri-time-line"></i>
+                        <span>Lasts 12–14 Hours</span>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <div class="quantity-selector">
+                        <button id="decreaseQty" aria-label="Decrease quantity"><i
+                                class="ri-subtract-line"></i></button>
+                        <span id="quantity">1</span>
+                        <button id="increaseQty" aria-label="Increase quantity"><i class="ri-add-line"></i></button>
+                    </div>
+                    <button class="btn-primary" id="addToCart">
+                        <span>Add to Cart</span>
+                        <i class="ri-shopping-bag-3-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <i class="ri-checkbox-circle-fill"></i>
+        <span>Added to cart successfully!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
